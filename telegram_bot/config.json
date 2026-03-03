@@ -1,0 +1,57 @@
+{
+  "bot_token": "8602088326:AAEqQcRAvxkr7-Nvs76EF8gStLAcu_4kKEg",
+  "timezone": "Europe/Minsk",
+  "business": {
+    "name": "Minsk Beauty Salon",
+    "welcome_text": "Добро пожаловать в салон красоты! Выберите услугу или запишитесь.",
+    "logo_url": "https://example.com/logo.jpg"
+  },
+  "contacts": {
+    "phone": "+375 29 123-45-67",
+    "email": "info@salon.by",
+    "address": "г. Минск, пр-т Независимости 10",
+    "instagram": "@salon_minsk"
+  },
+  "services": [
+    {
+      "id": "haircut",
+      "name": "Haircut",
+      "ru_name": "Стрижка",
+      "price": "25 BYN",
+      "desc": "Classic haircut",
+      "ru_desc": "Классическая стрижка",
+      "duration": 30,
+      "image_url": "https://example.com/haircut.jpg"
+    },
+    {
+      "id": "coloring",
+      "name": "Coloring",
+      "ru_name": "Окрашивание",
+      "price": "60 BYN",
+      "desc": "Hair coloring",
+      "ru_desc": "Окрашивание волос",
+      "duration": 120,
+      "image_url": "https://example.com/coloring.jpg"
+    }
+  ],
+  "working_hours": {
+    "mon-fri": [
+      [
+        "10:00",
+        "18:00"
+      ]
+    ],
+    "sat": [
+      [
+        "09:00",
+        "16:00"
+      ]
+    ],
+    "sun": [],
+    "time_step": 60,
+    "max_days_ahead": 30
+  },
+  "admin_password": "secret123",
+  "admin_chat_ids": []
+}
+
